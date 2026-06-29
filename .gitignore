@@ -1,0 +1,14 @@
+# backups de settings gerados pelo instalador
+settings.json.bak-*
+pack-easy-state.json
+
+# lixo de SO / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+.vscode/
+
+# node
+node_modules/
